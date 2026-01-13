@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;  
+  font-style: normal;
+}
+
+:root {
+  /* Fonts */
+  --primaryFont: "Inter", sans-serif;
+
+  /* Layout */
+  --containerSize: 1346.81px;
+  --marginXAuto: 0 auto;
+
+  /* Base Colors */
+  --clr-white: #ffffff;
+  --clr-gray: #6b7280;
+  --clr-lightBlue:#162456;
+
+
+  /* Primary Brand Greens (GTG) */
+  --clr-primary-dark: #0f3d2e;   /* buttons, footer */
+  --clr-primary-main: #1b5e46;   /* hover / accents */
+  --clr-primary-light: #9df4d2;  /* headings, highlights */
+  --clr-primary-soft: #e6f5ef;   /* background tints */
+
+  /* Secondary Accent */
+  --clr-accent-green: #00C950;
+
+  /* Text */
+  --text-heading: #0f3d2e;
+  --text-muted: #4d7c6a;
+  --text-greenLight:#032E15;
+
+  /* Gradients */
+  --btnGradient:
+  linear-gradient(180deg, #032E15 0%, #016630 100%);
+  --awardbg-gradient: linear-gradient(180deg, rgba(3, 46, 21, 0.6) 0%, rgba(1, 102, 48, 0.6) 100%);
+
+
+  --heading-gradient: linear-gradient(
+    134.72deg,
+    #9df4d2 0%,
+    #74cd2f 118.36%
+  );
+
+  /* Shadows */
+  --btnShadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/* Prevent text size issues on iOS & Root font sizing  */
+html {
+    font-size: 62.5%;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Smooth font rendering */
+body {
+  font-family: "Inter", sans-serif;  
+  text-rendering: optimizeLegibility;
+  /* Cross-browser font smoothing */
+  -webkit-font-smoothing: antialiased; /* Safari / Chrome */
+  -moz-osx-font-smoothing: grayscale;  /* Firefox (Mac) */
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* container */
+.fluidContainer {
+  width: 100%;
+  max-width: var(--containerSize);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  font-weight: 500;
+  font-size: 1.82rem;
+  line-height: 24px;
+  letter-spacing: 0px;
+  background: var(--btnGradient);
+  color: var(--clr-white);
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+    position: relative;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+.btn::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: var(--awardbg-gradient);
+  transform: rotate(-45deg);
+  transition: all 0.5s ease;
+  opacity: 0;
+}
+.greenText{
+  color: var(--text-greenLight);
+  font-weight: 300;
+  font-size: 16.18px;
+  line-height: 100%;
+}
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px var(--clr-primary-dark);
+}
+
+.btn:hover::before {
+  opacity: 1;
+  transform: rotate(-45deg) translateY(100%);
+}
+.row{
+  display: flex;
+}
+
+
+/* ===============================
+   Custom Radio Button
+================================ */
+
+.subscription-header input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #0a5c2f;
+  border-radius: 50%;
+  display: inline-grid;
+  place-content: center;
+  cursor: pointer;
+  margin-top: 3px;
+}
+
+/* Inner dot */
+.subscription-header input[type="radio"]::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.2s ease-in-out;
+  background-color: #0a5c2f;
+}
+
+/* Checked state */
+.subscription-header input[type="radio"]:checked::before {
+  transform: scale(1);
+}
+
+/* Optional: highlight text when selected */
+.subscription-header input[type="radio"]:checked + span {
+  color: #0a5c2f;
+  font-weight: 400;
+}

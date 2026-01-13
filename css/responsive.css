@@ -1,0 +1,194 @@
+@media (max-width: 1300px) {
+  .perfume-row {
+    gap: 60px;
+  }
+  .collection-section .row {
+    gap: 10px;
+  }
+  .product-gallery {
+    width: 50%;
+  }
+  .main-image {width: auto;}
+  .perfumRightCol{
+      width: 50%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .main-image{
+      height: auto;
+  }
+  .footer-right {
+      max-width: 390px;
+  }
+  .footer-left {
+      display: flex;
+      gap: 32px;
+      width: calc(100% - 390px);
+  }
+   html {
+    font-size: 52%;
+  }
+  .shop-btn {
+    width: 130px;
+    height: 40px;
+  }
+  .box1 .mini{gap: 10px;}
+  .fragrance{
+      flex: 0 0 100px;
+  }
+}
+
+@media (max-width: 991px) {
+  .included{flex-wrap: wrap;}
+    .logo {max-width:80px;}
+    .hero-section {
+    background-position: left center;
+    min-height: initial;
+    padding-bottom: 20rem;
+}
+}
+
+@media (min-width: 770px) {
+  .hamburger, .close{ 
+    display: none;
+  }
+}
+@media (max-width: 769px) {
+  .hamburger {
+    display: flex;
+    cursor: pointer;
+  }
+  .menu{
+    flex-direction: column;
+  }
+  .counter-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 32px;
+  }
+  .counter-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 32px;
+  }
+  .perfume-row {
+      flex-wrap: wrap;
+      justify-content: center;
+  }
+  .nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-height: 100vh;
+    width: 100%; /* width of the menu */
+    background: #0a0a23; /* dark background */
+    transform: translateX(-100%); /* hidden off-screen to left */
+    transition: transform 0.4s ease;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 999;
+  }
+  .nav a {
+    color: var(--clr-white);
+  }
+  .close{
+    color: white;
+    font-size: 3.8rem;
+    position: absolute;
+    right: 20px;
+    top: 0;
+  }
+  .nav.active {
+    transform: translateX(0); /* slide in from left */
+  }
+
+  /* Optional: overlay behind menu */
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+    z-index: 998;
+  }
+
+  .overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+   .footer-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .footer-left {
+    gap: 30px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+  }
+   .footer-container {
+    flex-direction: column;
+  }
+
+  .footer-links-row {
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+  .footer-left {
+      width: 100%;
+  }
+  .dropdown .arrow{filter: invert(1);}
+  .dropdown-menu li a{color: #000;}
+  .collection-section .row {
+    flex-wrap: wrap;
+  }
+  .product-gallery, .perfumRightCol {
+      width: 100%;
+  }
+        
+}
+@media (max-width: 480px) {
+   .counter-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .footer-left {
+      gap: 7px;
+  }
+  .fragrances{
+      flex-wrap: wrap;
+  }
+  .shop-btn {
+    width: 115px;
+    height: 35px;
+    font-size: 1.4rem;
+} 
+}
+
+@media (max-width: 375px) {
+  .hero-text h1 {
+    font-size: 4.6rem;
+  }
+  .stats {
+    gap: 20px;
+  }
+  .stat strong {
+      font-size: 3rem;
+  }
+  .product-gallery .arrow{width: 30px;height: 30px;}
+  .product-gallery .arrow svg{width: 100%;height: 100%;}
+}
